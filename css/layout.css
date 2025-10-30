@@ -1,0 +1,206 @@
+#wrapper-no-nav {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-rows: 93vh auto;
+      grid-template-rows: 93vh auto;
+}
+
+#wrapper-with-nav {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-rows: 50px 93vh auto;
+      grid-template-rows: 50px 93vh auto;
+}
+
+nav {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: auto 10vw 10vw;
+      grid-template-columns: auto 10vw 10vw;
+  z-index: 1;
+  -webkit-box-shadow: 0 1px 2px 0 #f7ddda;
+          box-shadow: 0 1px 2px 0 #f7ddda;
+  min-height: 50px;
+}
+
+nav div {
+  margin: auto 0;
+  z-index: 1;
+}
+
+nav div.logo {
+  padding-left: 1vw;
+  cursor: pointer;
+}
+
+nav .icon {
+  text-align: center;
+  cursor: pointer;
+}
+
+nav .cart {
+  height: 2vh;
+}
+
+header {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 50vw auto;
+      grid-template-columns: 50vw auto;
+  margin: 0 0;
+}
+
+header #left {
+  margin: 0 0;
+  z-index: 100;
+  background: white;
+  width: 50vw;
+  height: 100vh;
+}
+
+header #left .right-offset {
+  margin: 11vh 0 0 12vw;
+}
+
+header #right {
+  z-index: 2;
+}
+
+header #right #main-image {
+  height: 100vh;
+}
+
+header #right #main-description {
+  background-color: whitesmoke;
+  -webkit-animation-delay: 1.5s;
+          animation-delay: 1.5s;
+  position: relative;
+  top: 65vh;
+  left: 10vw;
+  width: 18vw;
+  padding: 1vh 1vw;
+  height: 0px;
+  opacity: 0;
+}
+
+#listing-wrapper {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 20vw 20vw 20vw 20vw;
+      grid-template-columns: 20vw 20vw 20vw 20vw;
+  grid-column-gap: 3vw;
+  grid-row-gap: 6vh;
+  margin: 20vh auto;
+}
+
+#detail-wrapper {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 10vw 50vw 40vw;
+      grid-template-columns: 10vw 50vw 40vw;
+}
+
+#detail-wrapper #main-image {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  animation-delay: 1s;
+  -webkit-animation-delay: 1s;
+}
+
+#detail-wrapper #thumbnails {
+  margin: 0 1.5vw;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#detail-wrapper #thumbnails img {
+  width: 100%;
+  margin: 1vh 0;
+  opacity: .5;
+  -webkit-transition-duration: 0.25s;
+          transition-duration: 0.25s;
+  cursor: pointer;
+}
+
+#detail-wrapper #thumbnails img:hover {
+  opacity: 1;
+  -webkit-transition-duration: 0.25s;
+          transition-duration: 0.25s;
+}
+
+#detail-wrapper .item-details {
+  padding: 2% 15%;
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-rows: 10vh 6vh 6vh 2vh 6vh auto; 
+      grid-template-rows: 10vh 6vh 6vh 2vh 6vh auto;
+  grid-row-gap: 3vh;
+}
+
+#detail-wrapper .item-details > * {
+  margin: auto 0;
+}
+
+#detail-wrapper .item-details :last-child {
+  border-bottom: 0px;
+  margin: 0 0;
+}
+
+#detail-wrapper .item-details .customizer {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 20% 35%;
+      grid-template-columns: 20% 35%;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+#cart-wrapper {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 60% 32%;
+      grid-template-columns: 60% 32%;
+  margin: 5vh 10vw;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+#cart-wrapper #left ul {
+  margin: 0 !important;
+  -webkit-padding-start: 0 !important;
+          padding-inline-start: 0 !important;
+}
+
+#cart-wrapper #left ul li {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 25% 70%;
+      grid-template-columns: 25% 70%;
+  margin: 5vh 0;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+#cart-wrapper #left ul li img {
+  width: 100%;
+}
+
+#cart-wrapper #left ul li div .spaced {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 20% 25% 55%;
+      grid-template-columns: 20% 25% 55%;
+}
+
+#cart-wrapper #right {
+  background-color: #f2f2f2;
+  padding: 6vh;
+  color: #977875;
+}
+/*# sourceMappingURL=layout.css.map */

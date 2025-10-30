@@ -1,0 +1,247 @@
+body {
+  height: 100%;
+  margin: 0px;
+  font-family: 'Raleway', sans-serif;
+  font-weight: normal;
+  text-transform: none;
+  font-size: 1.2em;
+  letter-spacing: 1.25px;
+  -webkit-text-size-adjust: none;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.main-title {
+  font-size: 8em;
+}
+
+.title {
+  font-size: 1.8em;
+  line-height: 2em;
+  font-family: 'EB Garamond', serif;
+  text-transform: capitalize;
+}
+
+.sub-title {
+  font-size: 1em;
+  line-height: 2em;
+}
+
+.padded-header {
+  border-bottom: 1px solid #767676;
+  margin-bottom: 10px;
+}
+
+.body {
+  font-size: .7em;
+  padding-top: 1em;
+  color: gray;
+  line-height: 1.5em;
+  letter-spacing: .9px;
+  text-align: justify;
+}
+
+.li {
+  line-height: 2em;
+  border-bottom: 1px solid black;
+}
+
+.right {
+  text-align: right;
+}
+
+.button {
+  color: white;
+  font-size: 1em;
+  font-family: helvetica;
+  text-decoration: none;
+  border: 1px solid white;
+  -webkit-transition-duration: .2s;
+  -moz-transition-duration: .2s;
+  background-color: black;
+  padding: 10px 20px;
+  -webkit-transition-duration: 0.25s;
+          transition-duration: 0.25s;
+  cursor: pointer;
+}
+
+.button.active {
+  color: black;
+  background-color: silver;
+  transition-duration: .2s;
+  -webkit-transition-duration: .2s;
+  -moz-transition-duration: .2s;
+}
+
+.button:hover {
+  color: black;
+  background-color: white;
+  border: solid 1px black;
+  transition-duration: .2s;
+  -webkit-transition-duration: .2s;
+  -moz-transition-duration: .2s;
+}
+
+.incrementer {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 30% 40% 30%;
+      grid-template-columns: 30% 40% 30%;
+  text-align: center;
+}
+
+.incrementer .button {
+  background-color: white;
+  color: black;
+  padding: 0px !important;
+  border: 0 !important;
+}
+
+.incrementer .button:hover {
+  border: 0 !important;
+  background-color: black;
+  color: white;
+}
+
+.select-hidden {
+  display: none;
+  visibility: hidden;
+  padding-right: 10px;
+}
+
+.select {
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  font-size: .7em;
+  color: white;
+  width: 100%;
+  min-height: 3em;
+}
+
+.select-styled {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  color: #c0392b;
+  line-height: 3em;
+  padding: 0 5%;
+  background-color: white;
+  border: 1px solid white;
+}
+
+.select-styled:after {
+  content: "";
+  width: 0;
+  height: 0;
+  border: 7px solid transparent;
+  border-color: #c0392b transparent transparent transparent;
+  position: absolute;
+  top: 16px;
+  right: 10px;
+}
+
+.select-styled:active:after, .select-styled.active:after {
+  top: 9px;
+  border-color: transparent transparent #c0392b transparent;
+}
+
+.select-options {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: 0;
+  z-index: 999;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background-color: #ab3326;
+}
+
+.select-options li {
+  margin: 0;
+  text-indent: 10%;
+  border-top: 1px solid #962d22;
+}
+
+.select-options li:hover {
+  color: #c0392b;
+  background: white;
+}
+
+.select-options li[rel="hide"] {
+  display: none;
+}
+
+.padding-side {
+  padding: 0 15%;
+}
+
+.grow-focus {
+  -webkit-transition: all 200ms ease-in;
+  -webkit-transform: scale(1);
+  -ms-transition: all 200ms ease-in;
+  -ms-transform: scale(1);
+  -moz-transition: all 200ms ease-in;
+  -moz-transform: scale(1);
+  transition: all 200ms ease-in;
+  transform: scale(1);
+}
+
+.grow-focus:hover {
+  -webkit-box-shadow: 0 4px 8px 0 #f7ddda, 0 6px 20px 0 #737373;
+          box-shadow: 0 4px 8px 0 #f7ddda, 0 6px 20px 0 #737373;
+  z-index: 2;
+  -webkit-transition: all 200ms ease-in;
+  -webkit-transform: scale(1.25);
+  -ms-transition: all 200ms ease-in;
+  -ms-transform: scale(1.25);
+  -moz-transition: all 200ms ease-in;
+  -moz-transform: scale(1.1);
+  transition: all 200ms ease-in;
+  -webkit-transform: scale(1.1);
+          transform: scale(1.1);
+  cursor: pointer;
+}
+
+.listing-card {
+  font-size: .5em;
+  display: inline-block;
+  border: 0;
+  position: relative;
+}
+
+.listing-card img {
+  width: 100%;
+}
+
+.listing-card header {
+  text-align: left;
+  margin: 5% 8% 6%;
+  font-size: 1.4em;
+  letter-spacing: 0.05em;
+  margin-bottom: 25px;
+}
+
+.listing-card footer {
+  padding: 3% 3% 6% 3%;
+  color: black;
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 80% 20%;
+      grid-template-columns: 80% 20%;
+}
+
+.listing-card footer span {
+  -ms-flex-item-align: center;
+      -ms-grid-row-align: center;
+      align-self: center;
+}
+
+.hide {
+  opacity: 0;
+}
+/*# sourceMappingURL=main.css.map */
